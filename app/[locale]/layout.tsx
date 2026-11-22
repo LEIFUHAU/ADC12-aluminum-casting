@@ -7,6 +7,8 @@ import VisitorTracker from '@/components/VisitorTracker';
 import '../globals.css';
 
 const siteUrl = 'https://c77799.com.cn';
+// GA4 衡量 ID：在 .env.local / 服务器环境变量 NEXT_PUBLIC_GA_MEASUREMENT_ID 中配置；留空则不加载统计脚本
+const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || '';
 const organizationJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
@@ -79,6 +81,19 @@ export default async function LocaleLayout({
   return (
     <html lang={locale}>
       <body>
+        {GA_MEASUREMENT_ID && (
+          <>
+            <script async src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`} />
+            <script
+              dangerouslySetInnerHTML={{
+                __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', '${GA_MEASUREMENT_ID}', { send_page_view: true });`,
+              }}
+            />
+          </>
+        )}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }} />
         <NextIntlClientProvider locale={locale} messages={messages}>
           <VisitorTracker />
