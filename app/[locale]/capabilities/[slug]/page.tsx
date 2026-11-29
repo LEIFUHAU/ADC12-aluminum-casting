@@ -122,7 +122,7 @@ export default async function CapabilityDetailPage({
 
   return (
     <main className="page-shell">
-      <Navigation />
+      <Navigation subPath={path} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
