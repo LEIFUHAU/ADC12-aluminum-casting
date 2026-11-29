@@ -1,10 +1,14 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
+
+const capabilitySlugs = ['die-casting', 'cnc-machining', 'surface-finishing', 'quality', 'factory'] as const;
 
 export default function Footer() {
   const t = useTranslations('landing.footer');
   const nav = useTranslations('landing.nav');
+  const cap = useTranslations('capabilitiesPages');
+  const locale = useLocale();
   const year = new Date().getFullYear();
 
   return (
@@ -16,7 +20,10 @@ export default function Footer() {
       <div>
         <p className="footer-column-title">{t('quickLinks')}</p>
         <nav className="footer-links" aria-label="Footer navigation">
-          <a href="#industries">{nav('industries')}</a><a href="#products">{nav('products')}</a><a href="#factory">{nav('factory')}</a><a href="#quality">{nav('quality')}</a>
+          <a href={`/${locale}`}>{nav('home')}</a>
+          {capabilitySlugs.map((slug) => (
+            <a key={slug} href={`/${locale}/capabilities/${slug}`}>{cap(`${slug}.nav`)}</a>
+          ))}
         </nav>
       </div>
       <div>

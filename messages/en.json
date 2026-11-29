@@ -215,5 +215,154 @@
   "metadata": {
     "title": "ADC12 Aluminum Die Casting | Custom Manufacturing",
     "description": "Custom ADC12 aluminum die casting parts built to your drawings. Automotive, motorcycle, industrial and custom manufacturing solutions."
+  },
+  "capabilitiesPages": {
+    "die-casting": {
+      "title": "ADC12 Aluminum Die Casting | High-Pressure Casting Service",
+      "description": "High-pressure ADC12 aluminum die casting built from your 3D drawing. 6,000 m² workshop in Foshan, 20+ years of experience, machining and inspection in one line.",
+      "h1": "ADC12 high-pressure die casting",
+      "intro": "ADC12 is an aluminum alloy used where thin walls, complex geometry and a consistent surface finish matter. We cast custom parts from your 3D model and 2D drawing, then take the part through machining, finishing and inspection.",
+      "cta": "Request a quote",
+      "sections": [
+        {
+          "heading": "What we cast",
+          "body": "Custom components rather than a fixed catalogue. Four application families cover most of the work that leaves the workshop.",
+          "items": [
+            "Automotive housings, brackets and structural components",
+            "Automation bodies and equipment assemblies",
+            "Lighting thermal housings, frames and custom fittings",
+            "Industrial equipment parts for machines and instruments"
+          ]
+        },
+        {
+          "heading": "How a program starts",
+          "body": "Every job starts with the drawing — geometry, wall thickness, tolerances, surface and inspection requirements are reviewed before a quote is issued.",
+          "items": [
+            "Send a 3D model, 2D drawing and target volume",
+            "Engineering review of geometry and manufacturability",
+            "Quote and production plan aligned to your requirements",
+            "Casting, machining, finishing and inspection in sequence"
+          ]
+        },
+        {
+          "heading": "Capacity behind the parts",
+          "body": "A 6,000 m² standardized workshop, more than 20 years of aluminum die-casting experience and a team of 60+ support production. Stated capacity is about 1.2 million parts per month, confirmed per part and mold before scheduling."
+        }
+      ],
+      "nav": "Die casting"
+    },
+    "cnc-machining": {
+      "title": "CNC Machining of Aluminum Die Castings | In-House Machining",
+      "description": "Critical interfaces, bores and datum surfaces machined to drawing after casting, in an in-house CNC workshop, with inspection scheduled alongside the machining operation.",
+      "h1": "Machining after casting",
+      "intro": "Casting produces the shape; machining makes it usable. Critical interfaces and datum surfaces are machined to the drawing in-house, so the part that leaves the workshop matches the drawing you sent.",
+      "cta": "Request a quote",
+      "sections": [
+        {
+          "heading": "What machining covers",
+          "body": "Machining scope is agreed at quotation stage together with the casting, so both operations are planned as one route.",
+          "items": [
+            "Critical interfaces and datum surfaces machined to drawing",
+            "Bores, faces and features that need tight control",
+            "Fixtures and setups developed for repeatable results",
+            "Machining planned alongside casting, not after it"
+          ]
+        },
+        {
+          "heading": "Verification during machining",
+          "body": "Inspection is scheduled with the machining operation rather than added at the end of the route.",
+          "items": [
+            "First-piece confirmation before running",
+            "IPQC patrol inspection during production",
+            "FQC full inspection before warehousing",
+            "Outbound sampling before shipment"
+          ]
+        }
+      ],
+      "nav": "CNC machining"
+    },
+    "surface-finishing": {
+      "title": "Surface Finishing for Aluminum Castings | Coating and Treatment",
+      "description": "Powder coating, anodizing and painting selected to the application, handled in the same workshop and carried through the same inspection chain.",
+      "h1": "Finishing selected to the application",
+      "intro": "Finish decides corrosion behaviour, appearance consistency and how the part reads in the hand. The option is agreed with the drawing and the use case, not chosen by habit.",
+      "cta": "Ask about finishes",
+      "sections": [
+        {
+          "heading": "Options",
+          "body": "The common treatments are powder coating, anodizing and painting; the choice follows the application and the appearance requirement.",
+          "items": [
+            "Powder coating",
+            "Anodizing",
+            "Painting",
+            "Surface treatment selected to the application"
+          ]
+        },
+        {
+          "heading": "Control",
+          "body": "Finishing sits inside the same inspection chain as the casting, so a treated part is checked before it is packed.",
+          "items": [
+            "Appearance and function requirements agreed before production",
+            "Finishing and inspection in the same workshop",
+            "Delivery documents aligned to project requirements"
+          ]
+        }
+      ],
+      "nav": "Surface finishing"
+    },
+    "quality": {
+      "title": "Quality Control for ADC12 Die Castings | Five Checkpoints",
+      "description": "IQC, first-piece confirmation, IPQC patrol, FQC full inspection and outbound sampling — inspection carried through every die-casting program.",
+      "h1": "Quality, documented",
+      "intro": "Quality requirements are reviewed with the drawing, then carried through production, inspection and delivery documentation. Five checkpoints are standard on every program.",
+      "cta": "Send your inspection requirements",
+      "sections": [
+        {
+          "heading": "Five checkpoints",
+          "items": [
+            "IQC incoming material inspection",
+            "Mold pre-check and first-piece confirmation",
+            "IPQC patrol inspection during production",
+            "FQC full inspection before warehousing",
+            "Outbound sampling before shipment"
+          ]
+        },
+        {
+          "heading": "Records and documents",
+          "body": "Inspection records and delivery documents can be aligned with each project requirement. Tell us at quotation stage which reports you need, and the inspection scope is written into the route."
+        }
+      ],
+      "nav": "Quality control"
+    },
+    "factory": {
+      "title": "Factory | 6,000 m² Aluminum Die Casting Workshop in Foshan",
+      "description": "6,000 m² standardized workshop, 20+ years of aluminum die casting and a 60+ team, with die-casting, mold, CNC, production and finishing areas.",
+      "h1": "The workshop behind the parts",
+      "intro": "A standardized 6,000 m² workshop in Foshan, more than 20 years of aluminum die-casting experience and a team of 60+ supporting custom castings from tooling through machining and finishing.",
+      "cta": "Arrange a factory visit",
+      "sections": [
+        {
+          "heading": "Areas you can verify",
+          "items": [
+            "Die-casting line",
+            "Mold and tooling workshop",
+            "CNC machining workshop",
+            "Production workshop",
+            "Finishing and inspection area"
+          ]
+        },
+        {
+          "heading": "Factory profile",
+          "items": [
+            "6,000 m² standardized workshop",
+            "20+ years of aluminum die casting",
+            "60+ professional team",
+            "Stated capacity of about 1.2 million parts per month",
+            "Foshan, Guangdong, China"
+          ]
+        }
+      ],
+      "nav": "Factory"
+    }
   }
 }
