@@ -40,3 +40,9 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 dev-server.log
+
+# macOS AppleDouble junk
+._*
+
+# local lead backups (personal data, not source)
+/backups/

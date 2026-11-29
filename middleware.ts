@@ -11,7 +11,17 @@ export function middleware(request: NextRequest) {
   if (path.startsWith('/admin') || path.startsWith('/api/')) {
     return NextResponse.next();
   }
-  return intlMiddleware(request);
+  const response = intlMiddleware(request);
+
+  // next-intl 默认用 307 临时跳转，改为 301 永久跳转，便于搜索引擎合并 / 与 /en 的权重
+  if (response.status === 307 || response.status === 308) {
+    const location = response.headers.get('location');
+    if (location) {
+      return NextResponse.redirect(new URL(location, request.url), 301);
+    }
+  }
+
+  return response;
 }
 
 export const config = {

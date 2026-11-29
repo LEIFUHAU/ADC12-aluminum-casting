@@ -12,7 +12,8 @@ export default function Contact() {
 
   const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    const formData = new FormData(event.currentTarget);
+    const form = event.currentTarget;
+    const formData = new FormData(form);
     setStatus('sending');
     try {
       const res = await fetch('/api/lead', {
@@ -30,7 +31,7 @@ export default function Contact() {
       });
       if (!res.ok) throw new Error('failed');
       setStatus('success');
-      event.currentTarget.reset();
+      form.reset();
     } catch {
       setStatus('error');
     }

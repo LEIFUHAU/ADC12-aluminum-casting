@@ -10,7 +10,10 @@ export default function VisitorTracker() {
   useEffect(() => {
     let visitorId = localStorage.getItem('visitor_id');
     if (!visitorId) {
-      visitorId = crypto.randomUUID();
+      visitorId =
+        typeof crypto !== 'undefined' && 'randomUUID' in crypto
+          ? crypto.randomUUID()
+          : 'v-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
       localStorage.setItem('visitor_id', visitorId);
     }
 
