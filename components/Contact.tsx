@@ -31,6 +31,11 @@ export default function Contact() {
       });
       if (!res.ok) throw new Error('failed');
       setStatus('success');
+      // GA4 转化事件：仅在配置了 NEXT_PUBLIC_GA_MEASUREMENT_ID 后生效
+      const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+      if (typeof w.gtag === 'function') {
+        w.gtag('event', 'generate_lead', { form_name: 'contact', source: 'website' });
+      }
       form.reset();
     } catch {
       setStatus('error');
